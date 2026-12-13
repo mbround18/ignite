@@ -5,7 +5,7 @@ edition = "2021"
 
 [dependencies]
 # Discord bot framework
-poise = "0.6"
+poise = "0.7"
 serenity = { version = "0.12", default-features = false, features = ["client", "gateway", "rustls_backend", "model", "cache"] }
 
 # Async runtime
